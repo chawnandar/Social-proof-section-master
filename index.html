@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Social proof section</title>
+    <!-- font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      :root {
+        /* primary  */
+        --magenta-dark: hsl(300, 43%, 22%);
+        --pink-soft: hsl(333, 80%, 67%);
+        /* neutral  */
+        --magenta-dark-grayish: hsl(303, 10%, 53%);
+        --magenta-light-grayish: hsl(300, 24%, 96%);
+        --white: hsl(0, 0%, 100%);
+      }
+      main {
+        font-family: "League Spartan", sans-serif;
+        display: grid;
+        grid-template-columns: 1fr;
+        place-items: center;
+        /* background-color: red; */
+        min-height: 100vh;
+        background-color: white;
+        background-image: url("/images/bg-pattern-top-mobile.svg"),
+          url("/images/bg-pattern-bottom-mobile.svg");
+          background-repeat: no-repeat, no-repeat;
+          background-position: left top, left bottom;
+          
+      }
+      .social-proof-section {
+        min-width: 80%;
+        text-align: center;
+        padding: 5rem 3rem;
+      }
+
+      .social-proof-section h1,
+      .rating__caption {
+        color: var(--magenta-dark);
+      }
+      .rating__caption {
+        font-weight: 700;
+        margin-top: 0.5rem;
+      }
+      .social-proof-section h1 {
+        margin: auto;
+        width: 80%;
+      }
+      .social-proof-section .description {
+        line-height: 1.5rem;
+        margin: 1rem;
+        color: var(--magenta-dark-grayish);
+      }
+      .rating {
+        margin: 3rem 0;
+        width: 100%;
+      }
+      .rating__card {
+        background-color: var(--magenta-light-grayish);
+        padding: 1rem;
+        margin: 1rem 0;
+        border-radius: 0.5rem;
+      }
+      .testimonial {
+        display: grid;
+        grid-template-columns: 1fr;
+        place-items: center;
+        gap: 1.5rem;
+      }
+      .testimonial_card {
+        width: 100%;
+        background-color: var(--magenta-dark);
+        color: var(--white);
+        border-radius: 0.5rem;
+        text-align: left;
+        padding: 2.5rem 2rem;
+      }
+      .testimonial__profile img {
+        border-radius: 50%;
+        width: 3rem;
+        margin-right: 1rem;
+      }
+      .testimonial__profile div p {
+        line-height: 1.5;
+        color: var(--pink-soft);
+      }
+      .testimonial__profile {
+        display: flex;
+        align-items: center;
+      }
+      .testimonial__user-review {
+        line-height: 1.5;
+        margin-top: 1.5rem;
+      }
+      @media (min-width: 1000px) {
+        main{
+          background-image: url("/images/bg-pattern-top-desktop.svg"),
+          url("/images/bg-pattern-bottom-desktop.svg");
+          background-repeat: no-repeat, no-repeat;
+          background-position: left top, right bottom;
+        }
+        .social-proof-section {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 3rem;
+          text-align: left;
+          /* padding: 2rem 3rem;*/
+          margin: 1rem 4rem;
+          overflow: hidden;
+        }
+
+        .heading {
+          grid-column: 1 / 2;
+        }
+        .heading h1 {
+          font-size: 4rem;
+          margin: 0;
+        }
+        .heading .description {
+          font-size: 1.2rem;
+          margin: 2rem 0;
+          width: 80%;
+        }
+        .rating {
+          grid-column: 2 / 3;
+          margin: 0;
+          transform: translateX(2rem);
+        }
+        .rating__card {
+          display: flex;
+          align-items: center;
+
+          width: 80%;
+        }
+        .rating__stars {
+          margin-left: 2rem;
+        }
+        .rating__caption {
+          margin: auto 0 auto 1rem;
+        }
+        .rating__card-report {
+          transform: translateX(3rem);
+        }
+        .rating__card-bestTech {
+          transform: translateX(6rem);
+        }
+        .testimonial {
+          grid-column: 1 / -1; /* full width */
+          display: flex;
+          justify-content: space-between;
+          margin-top: -2rem;
+          transform: translateY(1rem);
+          margin-bottom: 5rem;
+        }
+
+        .testimonial .testimonial__2 {
+          transform: translateY(3rem);
+        }
+        .testimonial .testimonial__3 {
+          transform: translateY(6rem);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="social-proof-section">
+        <div class="heading">
+          <h1>10,000+ of our users love our products.</h1>
+          <p class="description">
+            We only provide great products combined with excellent customer
+            service. See what our satisfied customers are saying about our
+            services.
+          </p>
+        </div>
+
+        <div class="rating">
+          <div class="rating__card rating__card-review">
+            <div class="rating__stars">
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+            </div>
+            <p class="rating__caption">Rated 5 Stars in Reviews</p>
+          </div>
+          <div class="rating__card rating__card-report">
+            <div class="rating__stars">
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+            </div>
+            <p class="rating__caption">Rated 5 Stars in Report Guru</p>
+          </div>
+          <div class="rating__card rating__card-bestTech">
+            <div class="rating__stars">
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+              <img src="images/icon-star.svg" alt="Stars icon for rating" />
+            </div>
+            <p class="rating__caption">Rated 5 Stars in BestTech</p>
+          </div>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial_card testimonial__1">
+            <div class="testimonial__profile">
+              <img
+                src="images/image-colton.jpg"
+                alt="Profile image of Coltom Smith"
+              />
+              <div>
+                <h4>Colton Smith</h4>
+                <p>Verified Buyer</p>
+              </div>
+            </div>
+            <p class="testimonial__user-review">
+              "We needed the same printed design as the one we had ordered a
+              week prior. Not only did they find the original order, but we also
+              received it in time. Excellent!"
+            </p>
+          </div>
+
+          <div class="testimonial_card testimonial__2">
+            <div class="testimonial__profile">
+              <img
+                src="images/image-irene.jpg"
+                alt="Profile image of Irene Roberts"
+              />
+              <div>
+                <h4>Irene Roberts</h4>
+                <p>Verified Buyer</p>
+              </div>
+            </div>
+            <p class="testimonial__user-review">
+              "Customer service is always excellent and very quick turn around.
+              Completely delighted with the simplicity of the purchase and the
+              speed of delivery."
+            </p>
+          </div>
+
+          <div class="testimonial_card testimonial__3">
+            <div class="testimonial__profile">
+              <img
+                src="images/image-anne.jpg"
+                alt="Profile image of Anne Wallace"
+              />
+              <div>
+                <h4>Anne Wallace</h4>
+                <p>Verified Buyer</p>
+              </div>
+            </div>
+            <p class="testimonial__user-review">
+              "Put an order with this company and can only praise them for the
+              very high standard. Will definitely use them again and recommend
+              them to everyone!"
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
